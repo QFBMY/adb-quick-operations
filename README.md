@@ -1,2 +1,27 @@
-# adb-quick-operations
-谷歌sdk-platform-tools的快捷操作,以命令行的形式,无需任何配置,即可配置成功
+以命令行的形式快速配置谷歌Platform-Tools的环境搭建,且激活菊花hw的无线调试555(不代表有这个开关)或者在无网络的情况下使用shizuku
+
+-----
+
+# 操作
+
+1. 下载谷歌 [Platform-Tools](https://developer.android.com/tools/releases/platform-tools?hl=zh-cn) 到本地
+
+   ![image-20260802162050378](adb-pl.assets/image-20260802162050378.png)
+
+2. 将下载的压缩包解压 (不会找教程)
+
+3. 将解压缩的这个文件放入存放相关文件夹（可不操作）
+
+4. 将[项目](https://github.com/QFBMY/adb-quick-operations) 中的''adb添加到环境变量''存入到**Platform-Tools文件夹**中,以**管理员的身份**运行这个脚本,即可完成环境搭建
+
+5. 将手机插入电脑中
+
+ - 进入手机的关于手机多次点击版本号,即可进入开发者模式
+
+- 进入开发者模式后,以自己手机品牌型号打开ADB模式(不懂就谷歌或DeepSeek)
+
+- 菊花机型需打开  连接USB时总是弹出提示  "仅充电"模式下允许ADB 调试
+
+6.使用项目中的''ADB5555'' 即可完成 被砍了无线调试下 打开端口及无网络的情况下使用shizuku
+
+<img src="adb-pl.assets/Screenshot_20260802_162721.jpg" alt="Screenshot_20260802_162721" style="zoom: 25%;" />
