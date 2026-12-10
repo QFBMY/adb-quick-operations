@@ -4,19 +4,19 @@
 
 # 操作
 
-1. 下载谷歌 [Platform-Tools](https://developer.android.com/tools/releases/platform-tools?hl=zh-cn) 到本地
+1. 下载谷歌 [点击下载](https://developer.android.com/tools/releases/platform-tools?hl=zh-cn) [Windows直达下载](https://dl.google.com/android/repository/platform-tools-latest-windows.zip?hl=zh-cn) [Mac直达下载](https://dl.google.com/android/repository/platform-tools-latest-darwin.zip?hl=zh-cn) [Linux直达下载](https://dl.google.com/android/repository/platform-tools-latest-linux.zip?hl=zh-cn) Platform-Tools调试工具到本地
 
    ![image-20260802162050378](adb-pl.assets/image-20260802162050378.png)
 
-2. 将下载的压缩包解压 (不会找教程)
+2. 将下载的压缩包`Platform-Tools调试工具`解压 (不会找教程)
 
-3. 将解压缩的这个文件放入存放相关文件夹（可不操作）
+3. 将解压好的文件夹放到你想存放的位置（可不操作）
 
-4. 将[项目](https://github.com/QFBMY/adb-quick-operations) 中的''adb添加到环境变量''存入到**Platform-Tools文件夹**中,以**管理员的身份**运行这个脚本,即可完成环境搭建
+4. 将[项目](https://github.com/QFBMY/adb-quick-operations) 中的`adb添加到环境变量``ADB5555`存入到**Platform-Tools文件夹**中,并以**管理员的身份**运行这个脚本`adb添加到环境变量`即可完成环境搭建
 
 5. 将手机插入电脑中
 
- - 进入手机的关于手机多次点击版本号,即可进入开发者模式
+- 进入手机的关于手机多次点击版本号,即可进入开发者模式
 
 - 进入开发者模式后,以自己手机品牌型号打开ADB模式(不懂就谷歌或DeepSeek)
 
