@@ -8,11 +8,11 @@
 
    ![image-20260802162050378](adb-pl.assets/image-20260802162050378.png)
 
-2. 将下载的压缩包`Platform-Tools调试工具`解压 (不会找教程)
+2. 将下载的压缩包`Platform-Tools调试工具`解压 ( 不会找，教程或下方其他工具 )
 
 3. 将解压好的文件夹放到你想存放的位置（可不操作）
 
-4. 将[项目](https://github.com/QFBMY/adb-quick-operations) 中的`adb添加到环境变量``ADB5555`存入到**Platform-Tools文件夹**中,并以**管理员的身份**运行这个脚本`adb添加到环境变量`即可完成环境搭建
+4. 将[项目](https://github.com/QFBMY/adb-quick-operations) 中的`adb添加到环境变量，ADB5555`存入到**Platform-Tools文件夹**中,并以**管理员的身份**运行这个脚本`adb添加到环境变量`即可完成环境搭建
 
 5. 将手机插入电脑中
 
@@ -25,3 +25,14 @@
 6.使用项目中的''ADB5555'' 即可完成 被砍了无线调试下 打开端口及无网络的情况下使用shizuku
 
 <img src="adb-pl.assets/Screenshot_20260802_162721.jpg" alt="Screenshot_20260802_162721" style="zoom: 25%;" />
+
+## 其他工具
+
+- 解压缩软件：bandzip6.29 当前版本是这款软件的最后一个免费版本
+
+  <img src="README.assets/PixPin_2026-12-14_14-44-26.png" alt="PixPin_2026-12-14_14-44-26" style="zoom: 67%;" />
+
+- 快速打开环境变量后台启动器：[Lucy快速启动-更新记录&下载地址](https://www.yuque.com/lucy/lucy/record) 
+
+- 手机投屏到电脑工具：[Releases · Genymobile/scrcpy](https://github.com/Genymobile/scrcpy/releases/) 
+
