@@ -12,7 +12,7 @@
 
 3. 将解压好的文件夹放到你想存放的位置（可不操作）
 
-4. 将[项目](https://github.com/QFBMY/adb-quick-operations) 中的`adb添加到环境变量，ADB5555`存入到**Platform-Tools文件夹**中,并以**管理员的身份**运行这个脚本`adb添加到环境变量`即可完成环境搭建
+4. 将[项目](https://github.com/QFBMY/adb-quick-operations) 或[小飞机高速下载](https://share.feijipan.com/s/I6guIm8p?code=jznb) 中的`adb添加到环境变量，ADB5555`存入到**Platform-Tools文件夹**中,并以**管理员的身份**运行这个脚本`adb添加到环境变量`即可完成环境搭建
 
 5. 将手机插入电脑中
 
@@ -29,6 +29,7 @@
 ## 其他工具
 
 - 解压缩软件：bandzip6.29 当前版本是这款软件的最后一个免费版本
+  [Bandzip6.29 最后的无广告免费版（非破解） - 吾爱破解 - 52pojie.cn](https://www.52pojie.cn/thread-1609663-1-1.html)
 
   <img src="README.assets/PixPin_2026-12-14_14-44-26.png" alt="PixPin_2026-12-14_14-44-26" style="zoom: 67%;" />
 
